@@ -13435,13 +13435,13 @@
         "language": "en",
         "link": "https://www.bloomberg.com/news/articles/2021-08-19/onlyfans-to-block-sexually-explicit-videos-starting-in-october",
         "manual_status_code": 0,
-        "page_rating": 16,
-        "page_rating_contents": 40,
+        "page_rating": 30,
+        "page_rating_contents": 86,
         "page_rating_visits": 0,
         "page_rating_votes": 0,
         "permanent": false,
         "source_url": "https://www.bloomberg.com",
-        "status_code": 403,
+        "status_code": 200,
         "tags": [
             "onlyfans",
             "technofeudalism"

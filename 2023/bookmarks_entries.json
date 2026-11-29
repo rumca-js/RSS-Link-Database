@@ -21500,13 +21500,13 @@
         "language": "pl",
         "link": "https://www.fxmag.pl/artykul/czy-to-jest-zamach-na-wolnosc-finansowa-powstaje-pierwsza-miedzynarodowa-waluta-cyfrowa",
         "manual_status_code": 0,
-        "page_rating": 30,
-        "page_rating_contents": 86,
+        "page_rating": 16,
+        "page_rating_contents": 40,
         "page_rating_visits": 0,
         "page_rating_votes": 0,
         "permanent": false,
         "source_url": "https://www.fxmag.pl",
-        "status_code": 200,
+        "status_code": 403,
         "tags": [
             "cbdc",
             "unicoin"
