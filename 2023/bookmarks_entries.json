@@ -48782,13 +48782,13 @@
         "language": "en-US",
         "link": "https://www.eurasiareview.com/17112023-the-ben-gurion-canal-israels-potential-revolutionary-alternative-to-suez-analysis",
         "manual_status_code": 0,
-        "page_rating": 16,
-        "page_rating_contents": 40,
+        "page_rating": 30,
+        "page_rating_contents": 86,
         "page_rating_visits": 0,
         "page_rating_votes": 0,
         "permanent": false,
         "source_url": "https://www.eurasiareview.com",
-        "status_code": 403,
+        "status_code": 200,
         "tags": [
             "ben gurion canal",
             "israel"
@@ -49155,7 +49155,7 @@
             "surveillance",
             "technofeudalism"
         ],
-        "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hemisphere-project-logo.png",
+        "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hemisphere-project-logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
         "title": "Hemisphere Project - Wikipedia",
         "vote": 0
     },
@@ -49246,7 +49246,7 @@
             "artificial intelligence",
             "pentagon"
         ],
-        "thumbnail": "https://dims.apnews.com/dims4/default/2d2e13d/2147483647/strip/true/crop/5063x3374+0+1/resize/980x653!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F65%2Fbf%2F05eefe339b9b2b767f6a77200c0e%2F01a19ae6ec0b451a85cf81f10fc5ff34",
+        "thumbnail": "https://dims.apnews.com/dims4/default/5dc798c/2147483647/strip/true/crop/5063x3375+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F65%2Fbf%2F05eefe339b9b2b767f6a77200c0e%2F01a19ae6ec0b451a85cf81f10fc5ff34",
         "title": "Pentagon's AI initiatives accelerate hard decisions on lethal autonomous weapons",
         "vote": 0
     },
@@ -49305,7 +49305,7 @@
             "privacy",
             "surveillance"
         ],
-        "thumbnail": "https://tuta.com/assets/schneier.BL8y5Adq_2nwS3G.png",
+        "thumbnail": "https://tuta.com/assets/schneier.BL8y5Adq_1YUQxE.png",
         "title": "FBI Uses Backdoor Searches On US Citizens Without Warrants Or Probable Cause. Will Republicans Stop This Practice?",
         "vote": 0
     },
@@ -49415,7 +49415,7 @@
         "link": "https://en.wikiquote.org/wiki/Edward_Snowden",
         "manual_status_code": 0,
         "page_rating": 29,
-        "page_rating_contents": 82,
+        "page_rating_contents": 81,
         "page_rating_visits": 0,
         "page_rating_votes": 0,
         "permanent": false,
@@ -50780,7 +50780,7 @@
             "palestine",
             "war"
         ],
-        "thumbnail": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcc2968aedce6ef51/698a43820116822746983c1e/GettyImages-3217581.jpg?branch=production&width=3840&quality=75&auto=webp&crop=16:9",
+        "thumbnail": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcc2968aedce6ef51/698a43820116822746983c1e/GettyImages-3217581.jpg?branch=production&width=3000&quality=75&auto=webp&crop=16:9",
         "title": "Israeli Teen Who Refused to Enlist in the IDF Is Sentenced to 30 Days in Prison",
         "vote": 0
     },
